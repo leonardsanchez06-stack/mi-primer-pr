@@ -1,8 +1,8 @@
-ï»¿# Mi Primer Proyecto
+# Mi Primer Proyecto
 
 Bienvenido a este repositorio de ejemplo.
 
-## Descripcion
+## Descripción
 
 Este proyecto sirve como practica para aprender a usar Git y GitHub.
 
